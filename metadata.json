@@ -1,0 +1,12 @@
+{
+  "pub_key": "BLS_VER_KEY~ZwE2KHntLi8h-BC6-Favch00RZXR7vTk07npmQ4TtBIWcNQk7qv2QbvoermnnleGoxr0WqHwQDDVY6K8t7yaBH2u9ySWcHgrCoVyceYhO3yeI5tzCI24MHOQq2ZcOPIq6_REmUR6U9An1KO4sYRX0nllM6vgho_rHpHVb_uOx5-r",
+  "name": "👋 79anvi 🍀",
+  "description": "The Friendly Validator",
+  "company_name": "79anvi",
+  "company_website": "https://79anvi.com/",
+  "client_version": "v1.0.0",
+  "icon": {
+    "14x14": { "@1x": "https://raw.githubusercontent.com/79anvi/espresso-metadata/de574eee627ce219dc1d1838686379ecb67c59dc/14x14.jpg", "@2x": "https://raw.githubusercontent.com/79anvi/espresso-metadata/de574eee627ce219dc1d1838686379ecb67c59dc/24x24.jpg", "@3x": "https://raw.githubusercontent.com/79anvi/espresso-metadata/de574eee627ce219dc1d1838686379ecb67c59dc/28x28.jpg" },
+    "24x24": { "@1x": "https://raw.githubusercontent.com/79anvi/espresso-metadata/de574eee627ce219dc1d1838686379ecb67c59dc/42x42.jpg", "@2x": "https://raw.githubusercontent.com/79anvi/espresso-metadata/de574eee627ce219dc1d1838686379ecb67c59dc/48x48.jpg", "@3x": "https://raw.githubusercontent.com/79anvi/espresso-metadata/de574eee627ce219dc1d1838686379ecb67c59dc/72x72.jpg" }
+  }
+}
